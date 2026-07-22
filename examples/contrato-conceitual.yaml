@@ -1,0 +1,24 @@
+openapi: 3.0.3
+info:
+  title: Contrato conceitual de integração
+  version: 0.0.1
+  description: >-
+    Exemplo intencionalmente fictício. Não contém rotas, autenticação,
+    headers, recursos ou parâmetros do NDEX em produção.
+paths:
+  /demonstracao/recursos/{recurso}:
+    get:
+      summary: Consulta um recurso sintético previamente autorizado
+      parameters:
+        - name: recurso
+          in: path
+          required: true
+          schema:
+            type: string
+            example: indicador-demonstrativo
+      responses:
+        '200':
+          description: Resposta agregada demonstrativa
+        '403':
+          description: Operação não autorizada no exemplo
+

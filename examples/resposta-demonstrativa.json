@@ -1,0 +1,17 @@
+{
+  "aviso": "Resposta conceitual sem correspondência com recursos institucionais",
+  "recurso": "indicador-demonstrativo",
+  "geradoEm": "2026-07-22T14:00:00-03:00",
+  "dados": [
+    {
+      "categoria": "EXEMPLO_A",
+      "valorAgregado": 42
+    }
+  ],
+  "paginacao": {
+    "pagina": 1,
+    "itens": 1,
+    "total": 1
+  }
+}
+
